@@ -1,0 +1,34 @@
+b {
+    color: dark purple;
+    font-size: 20 px;
+}
+body {
+    background: #ffe6f2;
+}
+.menu {
+		display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 1rem;
+        background-color: #d63cb5;
+        color: black;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0 / 0.1);
+        background-bottom: 4px soled #63b3ed;
+
+}
+
+.menu-link:hover {
+background-color: #7c15b3;
+}
+
+.menu-link:hover {
+background-color: #7c15b3;
+
+}
+.menu-link {
+color: white;
+font-weight: 600;
+padding: 0.5rem 1rem;
+border-radius: 0.5rem;
+text-decoration: none;
+}
